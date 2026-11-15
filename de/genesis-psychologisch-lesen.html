@@ -39,9 +39,9 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="katholisch leben">
-    <link rel="icon" type="image/png" href="../static/img/logo.png?v=b270ec3bc44d">
-    <link rel="apple-touch-icon" href="../static/img/logo.png?v=b270ec3bc44d">
-    <link rel="manifest" href="../manifest.webmanifest?v=b270ec3bc44d">
+    <link rel="icon" type="image/png" href="../static/img/logo.png?v=7b7fa61529f8">
+    <link rel="apple-touch-icon" href="../static/img/logo.png?v=7b7fa61529f8">
+    <link rel="manifest" href="../manifest.webmanifest?v=7b7fa61529f8">
     
     <!-- Alternate language links for SEO -->
     
@@ -50,8 +50,28 @@
     <link rel="alternate" hreflang="de" href="https://katholisch.app/de/genesis-psychologisch-lesen.html">
     
     
-    <link rel="stylesheet" href="../static/css/main.css?v=b270ec3bc44d">
-    <link rel="stylesheet" href="../static/css/katholisch-app.css?v=b270ec3bc44d">
+    <link rel="stylesheet" href="../static/css/main.css?v=7b7fa61529f8">
+    
+    
+    <link rel="stylesheet" href="../static/css/motion.css?v=7b7fa61529f8">
+    
+    <link rel="stylesheet" href="../static/css/katholisch-app.css?v=7b7fa61529f8">
+    
+    <script>
+        // Motion layer (static/css/motion.css + static/js/motion.js). Content hidden for reveal
+        // animations becomes visible again if motion.js has not booted after 3 seconds.
+        (function() {
+            var root = document.documentElement;
+            if (!window.matchMedia || !('IntersectionObserver' in window)) return;
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            root.classList.add('motion');
+            setTimeout(function() {
+                if (!window.__motionBooted) root.classList.remove('motion');
+            }, 3000);
+        })();
+    </script>
+    <script defer src="../static/js/motion.js?v=7b7fa61529f8"></script>
+    
     
 </head>
 <body>
@@ -61,7 +81,7 @@
     <header class="site-header">
         <div class="container">
             <a href="../de/" class="logo">
-                <img src="../static/img/logo.png?v=b270ec3bc44d" alt="katholisch leben" class="logo-image">
+                <img src="../static/img/logo.png?v=7b7fa61529f8" alt="katholisch leben" class="logo-image">
                 
                 <span class="logo-text">katholisch leben</span>
                 
@@ -1749,6 +1769,14 @@
         </div>
         <div class="dropdown-content dropdown-level-2">
             
+    
+    
+    
+        
+        <a href="../de/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html" class="dropdown-link">15.11.2026 33. Sonntag im Jahreskreis</a>
+        
+    
+    
     
     
     
@@ -4232,6 +4260,14 @@
     
     
         
+        <a href="../de/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html" class="mobile-nav-link mobile-nav-level-2">15.11.2026 33. Sonntag im Jahreskreis</a>
+        
+    
+            
+            
+    
+    
+        
         <a href="../de/2026-10-04-siebenundzwanzigster-sonntag-im-jahreskreis.html" class="mobile-nav-link mobile-nav-level-2">04.10.2026 27. Sonntag im Jahreskreis</a>
         
     
@@ -5078,6 +5114,11 @@
     
     
     
+    
+    
+    
+    
+    
     <section class="content-section" style="--section-nesting-depth: 0;">
         
 
@@ -5509,11 +5550,17 @@
 
         
         
+        
     </section>
     
 
     
         
+    
+    
+    
+    
+    
     
     
     
@@ -5556,11 +5603,17 @@
 
         
         
+        
     </section>
     
 
     
         
+    
+    
+    
+    
+    
     
     
     
@@ -5602,11 +5655,17 @@
 
         
         
+        
     </section>
     
 
     
         
+    
+    
+    
+    
+    
     
     
     
@@ -5652,6 +5711,11 @@
             <div class="content-section-children">
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -5715,11 +5779,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -5783,11 +5853,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -5851,11 +5927,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -5919,11 +6001,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -5987,11 +6075,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6055,11 +6149,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6123,11 +6223,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6203,6 +6309,7 @@
 
         
         
+        
     </section>
     
 
@@ -6213,11 +6320,17 @@
 
         
         
+        
     </section>
     
 
     
         
+    
+    
+    
+    
+    
     
     
     
@@ -6263,6 +6376,11 @@
             <div class="content-section-children">
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6326,11 +6444,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6393,11 +6517,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6461,11 +6591,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6529,11 +6665,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6597,11 +6739,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6665,11 +6813,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6733,11 +6887,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6801,11 +6961,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6869,11 +7035,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -6938,11 +7110,17 @@
 
         
         
+        
     </section>
     
 
                 
                 
+    
+    
+    
+    
+    
     
     
     
@@ -7006,6 +7184,7 @@
 
         
         
+        
     </section>
     
 
@@ -7016,11 +7195,17 @@
 
         
         
+        
     </section>
     
 
     
         
+    
+    
+    
+    
+    
     
     
     
@@ -7076,11 +7261,17 @@
 
         
         
+        
     </section>
     
 
     
         
+    
+    
+    
+    
+    
     
     
     
@@ -7127,6 +7318,7 @@
             
         </div>
 
+        
         
         
     </section>
@@ -7182,6 +7374,12 @@
             const hideAfter = new Date(el.getAttribute('data-hide-after') + 'T23:59:59+02:00');
             if (!isNaN(hideAfter) && new Date() > hideAfter) {
                 el.style.display = 'none';
+                // Never leave an empty card behind: hide the enclosing section too
+                // if nothing visible is left in it.
+                const section = el.closest('section');
+                if (section && !section.querySelector('img, picture, video, iframe') && !section.textContent.trim()) {
+                    section.style.display = 'none';
+                }
             }
         });
 
