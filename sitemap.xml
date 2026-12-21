@@ -2,1023 +2,1532 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://katholisch.app/de/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/" />
+    <loc>https://www.katholisch.app/de/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-10-20-neunundzwanzigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-10-20-neunundzwanzigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2024-10-20-neunundzwanzigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-07-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-10-20-neunundzwanzigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-10-20-neunundzwanzigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-11-03-einunddreissigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-11-03-einunddreissigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2024-11-03-einunddreissigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-11-03-einunddreissigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-11-03-einunddreissigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-11-10-zweiunddreissigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-11-10-zweiunddreissigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2024-11-10-zweiunddreissigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-11-10-zweiunddreissigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-11-10-zweiunddreissigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-11-17-dreiunddreissigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-11-17-dreiunddreissigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2024-11-17-dreiunddreissigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-11-17-dreiunddreissigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-11-17-dreiunddreissigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-11-24-christkoenigsfest.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-11-24-christkoenigsfest.html" />
+    <loc>https://www.katholisch.app/de/2024-11-24-christkoenigsfest.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-11-24-christkoenigsfest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-11-24-christkoenigsfest.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-12-01-erster-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-12-01-erster-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2024-12-01-erster-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-12-01-erster-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-12-01-erster-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-12-08-zweiter-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-12-08-zweiter-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2024-12-08-zweiter-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-12-08-zweiter-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-12-08-zweiter-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-12-15-dritter-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-12-15-dritter-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2024-12-15-dritter-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-12-15-dritter-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-12-15-dritter-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-12-22-vierter-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-12-22-vierter-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2024-12-22-vierter-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-12-22-vierter-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-12-22-vierter-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2024-12-29-fest-der-hl-familie.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2024-12-29-fest-der-hl-familie.html" />
+    <loc>https://www.katholisch.app/de/2024-12-29-fest-der-hl-familie.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2024-12-29-fest-der-hl-familie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2024-12-29-fest-der-hl-familie.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-01-05-zweiter-sonntag-nach-weihnachten.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-01-05-zweiter-sonntag-nach-weihnachten.html" />
+    <loc>https://www.katholisch.app/de/2025-01-05-zweiter-sonntag-nach-weihnachten.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-01-05-zweiter-sonntag-nach-weihnachten.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-01-05-zweiter-sonntag-nach-weihnachten.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-01-12-fest-der-taufe-des-herrn.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-01-12-fest-der-taufe-des-herrn.html" />
+    <loc>https://www.katholisch.app/de/2025-01-12-fest-der-taufe-des-herrn.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-01-12-fest-der-taufe-des-herrn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-01-12-fest-der-taufe-des-herrn.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-01-19-zweiter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-01-19-zweiter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2025-01-19-zweiter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-01-19-zweiter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-01-19-zweiter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-01-26-dritter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-01-26-dritter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2025-01-26-dritter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-01-26-dritter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-01-26-dritter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-02-02-mariae-lichtmess.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-02-02-mariae-lichtmess.html" />
+    <loc>https://www.katholisch.app/de/2025-02-02-mariae-lichtmess.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-02-02-mariae-lichtmess.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-02-02-mariae-lichtmess.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-02-09-fuenfter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-02-09-fuenfter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2025-02-09-fuenfter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-02-09-fuenfter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-02-09-fuenfter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-02-16-sechster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-02-16-sechster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-02-16-sechster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-02-16-sechster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-02-16-sechster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-02-23-siebter-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-02-23-siebter-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-02-23-siebter-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-02-23-siebter-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-02-23-siebter-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-03-02-achter-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-03-02-achter-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-03-02-achter-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-03-02-achter-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-03-02-achter-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-03-05-aschermittwoch.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-03-05-aschermittwoch.html" />
+    <loc>https://www.katholisch.app/de/2025-03-05-aschermittwoch.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-03-05-aschermittwoch.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-03-05-aschermittwoch.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-03-09-erster-fastensonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-03-09-erster-fastensonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-03-09-erster-fastensonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-03-09-erster-fastensonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-03-09-erster-fastensonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-03-16-zweiter-fastensonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-03-16-zweiter-fastensonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-03-16-zweiter-fastensonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-03-16-zweiter-fastensonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-03-16-zweiter-fastensonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-03-23-dritter-fastensonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-03-23-dritter-fastensonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-03-23-dritter-fastensonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-03-23-dritter-fastensonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-03-23-dritter-fastensonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-03-30-vierter-fastensonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-03-30-vierter-fastensonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-03-30-vierter-fastensonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-03-30-vierter-fastensonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-03-30-vierter-fastensonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-04-06-fuenfter-fastensonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-04-06-fuenfter-fastensonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-04-06-fuenfter-fastensonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-04-06-fuenfter-fastensonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-04-06-fuenfter-fastensonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-04-13-palmsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-04-13-palmsonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-04-13-palmsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-04-13-palmsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-04-13-palmsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-04-20-ostersonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-04-20-ostersonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-04-20-ostersonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-04-20-ostersonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-04-20-ostersonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-04-27-zweiter-sonntag-der-osterzeit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-04-27-zweiter-sonntag-der-osterzeit.html" />
+    <loc>https://www.katholisch.app/de/2025-04-27-zweiter-sonntag-der-osterzeit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-04-27-zweiter-sonntag-der-osterzeit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-04-27-zweiter-sonntag-der-osterzeit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-05-04-dritter-sonntag-der-osterzeit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-05-04-dritter-sonntag-der-osterzeit.html" />
+    <loc>https://www.katholisch.app/de/2025-05-04-dritter-sonntag-der-osterzeit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-05-04-dritter-sonntag-der-osterzeit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-05-04-dritter-sonntag-der-osterzeit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-05-11-guter-hirt-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-05-11-guter-hirt-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-05-11-guter-hirt-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-05-11-guter-hirt-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-05-11-guter-hirt-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-05-18-fuenfter-sonntag-der-osterzeit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-05-18-fuenfter-sonntag-der-osterzeit.html" />
+    <loc>https://www.katholisch.app/de/2025-05-18-fuenfter-sonntag-der-osterzeit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-05-18-fuenfter-sonntag-der-osterzeit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-05-18-fuenfter-sonntag-der-osterzeit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-05-25-sechster-sonntag-der-osterzeit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-05-25-sechster-sonntag-der-osterzeit.html" />
+    <loc>https://www.katholisch.app/de/2025-05-25-sechster-sonntag-der-osterzeit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-05-25-sechster-sonntag-der-osterzeit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-05-25-sechster-sonntag-der-osterzeit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-06-01-siebenter-sonntag-der-osterzeit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-06-01-siebenter-sonntag-der-osterzeit.html" />
+    <loc>https://www.katholisch.app/de/2025-06-01-siebenter-sonntag-der-osterzeit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-06-01-siebenter-sonntag-der-osterzeit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-06-01-siebenter-sonntag-der-osterzeit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-06-15-dreifaltigkeitssonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-06-15-dreifaltigkeitssonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-06-15-dreifaltigkeitssonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-06-15-dreifaltigkeitssonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-06-15-dreifaltigkeitssonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-06-22-zwoelfter-sonntag-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-06-22-zwoelfter-sonntag-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2025-06-22-zwoelfter-sonntag-jahreskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-06-22-zwoelfter-sonntag-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-06-22-zwoelfter-sonntag-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-07-13-fuenfzehnter-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-07-13-fuenfzehnter-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-07-13-fuenfzehnter-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-07-13-fuenfzehnter-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-07-13-fuenfzehnter-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-07-20-sechzehnter-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-07-20-sechzehnter-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-07-20-sechzehnter-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-07-20-sechzehnter-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-07-20-sechzehnter-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-08-03-achtzehnter-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-08-03-achtzehnter-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-08-03-achtzehnter-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-08-03-achtzehnter-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-08-03-achtzehnter-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-08-10-neunzehnter-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-08-10-neunzehnter-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-08-10-neunzehnter-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-08-10-neunzehnter-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-08-10-neunzehnter-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-08-17-zwanzigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-08-17-zwanzigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-08-17-zwanzigster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-08-17-zwanzigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-08-17-zwanzigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-08-24-einundzwanzigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-08-24-einundzwanzigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-08-24-einundzwanzigster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-08-24-einundzwanzigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-08-24-einundzwanzigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-09-07-dreiundzwanzigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-09-07-dreiundzwanzigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-09-07-dreiundzwanzigster-sonntag.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-09-07-dreiundzwanzigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-09-07-dreiundzwanzigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-10-05-siebenundzwanzigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-10-05-siebenundzwanzigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-10-05-siebenundzwanzigster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-10-05-siebenundzwanzigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-10-05-siebenundzwanzigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-10-12-achtundzwanzigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-10-12-achtundzwanzigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-10-12-achtundzwanzigster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-10-12-achtundzwanzigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-10-12-achtundzwanzigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-10-19-neunundzwanzigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-10-19-neunundzwanzigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-10-19-neunundzwanzigster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-10-19-neunundzwanzigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-10-19-neunundzwanzigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-10-26-dreissigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-10-26-dreissigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-10-26-dreissigster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-10-26-dreissigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-10-26-dreissigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-11-09-weihetag-der-lateranbasilika.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-11-09-weihetag-der-lateranbasilika.html" />
+    <loc>https://www.katholisch.app/de/2025-11-09-weihetag-der-lateranbasilika.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-11-09-weihetag-der-lateranbasilika.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-11-09-weihetag-der-lateranbasilika.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-11-16-dreiunddreissigster-sonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-11-16-dreiunddreissigster-sonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-11-16-dreiunddreissigster-sonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-11-16-dreiunddreissigster-sonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-11-16-dreiunddreissigster-sonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-11-23-christkoenigsfest.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-11-23-christkoenigsfest.html" />
+    <loc>https://www.katholisch.app/de/2025-11-23-christkoenigsfest.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-11-23-christkoenigsfest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-11-23-christkoenigsfest.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-11-30-erster-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-11-30-erster-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-11-30-erster-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-11-30-erster-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-11-30-erster-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-12-07-zweiter-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-12-07-zweiter-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-12-07-zweiter-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-12-07-zweiter-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-12-07-zweiter-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-12-14-dritter-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-12-14-dritter-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-12-14-dritter-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-12-14-dritter-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-12-14-dritter-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-12-21-vierter-adventsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-12-21-vierter-adventsonntag.html" />
+    <loc>https://www.katholisch.app/de/2025-12-21-vierter-adventsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-12-21-vierter-adventsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-12-21-vierter-adventsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2025-12-28-fest-der-hl-familie.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2025-12-28-fest-der-hl-familie.html" />
+    <loc>https://www.katholisch.app/de/2025-12-28-fest-der-hl-familie.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2025-12-28-fest-der-hl-familie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2025-12-28-fest-der-hl-familie.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-01-04-zweiter-sonntag-im-weihnachtskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-01-04-zweiter-sonntag-im-weihnachtskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-01-04-zweiter-sonntag-im-weihnachtskreis.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-01-04-zweiter-sonntag-im-weihnachtskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-01-04-zweiter-sonntag-im-weihnachtskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-01-11-fest-der-taufe-des-herrn.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-01-11-fest-der-taufe-des-herrn.html" />
+    <loc>https://www.katholisch.app/de/2026-01-11-fest-der-taufe-des-herrn.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-01-11-fest-der-taufe-des-herrn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-01-11-fest-der-taufe-des-herrn.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-06-07-zehnter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-06-07-zehnter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-06-07-zehnter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-06-07-zehnter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-06-07-zehnter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-06-14-elfter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-06-14-elfter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-06-14-elfter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-06-14-elfter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-06-14-elfter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-06-21-zwoelfter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-06-21-zwoelfter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-06-21-zwoelfter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-06-21-zwoelfter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-06-21-zwoelfter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-06-28-dreizehnter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-06-28-dreizehnter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-06-28-dreizehnter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-06-28-dreizehnter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-06-28-dreizehnter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-07-05-vierzehnter-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-07-05-vierzehnter-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-07-05-vierzehnter-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-07-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-07-05-vierzehnter-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-07-05-vierzehnter-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-09-13-vierundzwanzigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-09-13-vierundzwanzigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-09-13-vierundzwanzigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-09-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-09-13-vierundzwanzigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-09-13-vierundzwanzigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-09-27-sechsundzwanzigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-09-27-sechsundzwanzigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-09-27-sechsundzwanzigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-09-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-09-27-sechsundzwanzigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-09-27-sechsundzwanzigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-10-04-siebenundzwanzigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-10-04-siebenundzwanzigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-10-04-siebenundzwanzigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-10-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-10-04-siebenundzwanzigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-10-04-siebenundzwanzigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html" />
+    <loc>https://www.katholisch.app/de/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/30-tagige-andacht-zum-hl-josef.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/30-tagige-andacht-zum-hl-josef.html" />
+    <loc>https://www.katholisch.app/de/30-taegige-andacht-zum-hl-josef.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/30-taegige-andacht-zum-hl-josef.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/30-taegige-andacht-zum-hl-josef.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/33-tgige-weihe-an-maria.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/33-tgige-weihe-an-maria.html" />
+    <loc>https://www.katholisch.app/de/33-taegige-weihe-an-maria.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/33-taegige-weihe-an-maria.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/33-taegige-weihe-an-maria.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ablasse-und-messstipendien-fuer-die-armen-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ablasse-und-messstipendien-fuer-die-armen-seelen.html" />
+    <loc>https://www.katholisch.app/de/ablaesse-und-messstipendien-fuer-die-armen-seelen.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ablaesse-und-messstipendien-fuer-die-armen-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ablaesse-und-messstipendien-fuer-die-armen-seelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/adam-bis-noah.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/adam-bis-noah.html" />
+    <loc>https://www.katholisch.app/de/adam-bis-noah.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/adam-bis-noah.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/adam-bis-noah.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/advent.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/advent.html" />
+    <loc>https://www.katholisch.app/de/advent.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/advent.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/advent.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/allerheiligen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/allerheiligen.html" />
+    <loc>https://www.katholisch.app/de/allerheiligen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/allerheiligen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/allerheiligen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/allerseelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/allerseelen.html" />
+    <loc>https://www.katholisch.app/de/allerseelen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/allerseelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/allerseelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ambrosius-von-mailand-340-bis-397.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ambrosius-von-mailand-340-bis-397.html" />
+    <loc>https://www.katholisch.app/de/ambrosius-von-mailand-340-bis-397.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ambrosius-von-mailand-340-bis-397.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ambrosius-von-mailand-340-bis-397.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/anbetung.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/anbetung.html" />
+    <loc>https://www.katholisch.app/de/anbetung.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/anbetung.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/anbetung.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/anima-christi.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/anima-christi.html" />
+    <loc>https://www.katholisch.app/de/anima-christi.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/anima-christi.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/anima-christi.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/april-eucharistie.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/april-eucharistie.html" />
+    <loc>https://www.katholisch.app/de/april-eucharistie.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/april-eucharistie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/april-eucharistie.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/aschermittwoch.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/aschermittwoch.html" />
+    <loc>https://www.katholisch.app/de/aschermittwoch.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/aschermittwoch.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/aschermittwoch.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/athanasius-von-alexandrien-297-bis-373.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/athanasius-von-alexandrien-297-bis-373.html" />
+    <loc>https://www.katholisch.app/de/athanasius-von-alexandrien-297-bis-373.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/athanasius-von-alexandrien-297-bis-373.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/athanasius-von-alexandrien-297-bis-373.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/aufopferung-der-funf-heiligen-wundmale-jesu.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/aufopferung-der-funf-heiligen-wundmale-jesu.html" />
+    <loc>https://www.katholisch.app/de/aufopferung-der-fuenf-heiligen-wundmale-jesu.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/aufopferung-der-fuenf-heiligen-wundmale-jesu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/aufopferung-der-fuenf-heiligen-wundmale-jesu.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/august-unbeflecktes-herz-mariens.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/august-unbeflecktes-herz-mariens.html" />
+    <loc>https://www.katholisch.app/de/august-unbeflecktes-herz-mariens.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/august-unbeflecktes-herz-mariens.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/august-unbeflecktes-herz-mariens.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/baseler-katechismus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/baseler-katechismus.html" />
+    <loc>https://www.katholisch.app/de/baseler-katechismus.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/baseler-katechismus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/baseler-katechismus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/bedeutung-passionszeit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/bedeutung-passionszeit.html" />
+    <loc>https://www.katholisch.app/de/bedeutung-passionszeit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/bedeutung-passionszeit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/bedeutung-passionszeit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/beichte-spickzettel.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/beichte-spickzettel.html" />
+    <loc>https://www.katholisch.app/de/beichte-spickzettel.html</loc>
+    <lastmod>2026-09-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/beichte-spickzettel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/beichte-spickzettel.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/beziehung-zu-namenspatron.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/beziehung-zu-namenspatron.html" />
+    <loc>https://www.katholisch.app/de/beziehung-zu-namenspatron.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/beziehung-zu-namenspatron.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/beziehung-zu-namenspatron.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/bibel-spickzettel.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/bibel-spickzettel.html" />
+    <loc>https://www.katholisch.app/de/bibel-spickzettel.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/bibel-spickzettel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/bibel-spickzettel.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/bibelauslegung-methoden.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/bibelauslegung-methoden.html" />
+    <loc>https://www.katholisch.app/de/bibelauslegung-methoden.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/bibelauslegung-methoden.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/bibelauslegung-methoden.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/biblisch-ist-katholisch.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/biblisch-ist-katholisch.html" />
+    <loc>https://www.katholisch.app/de/biblisch-ist-katholisch.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/biblisch-ist-katholisch.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/biblisch-ist-katholisch.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/christihimmelfahrt.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/christihimmelfahrt.html" />
+    <loc>https://www.katholisch.app/de/christihimmelfahrt.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/christihimmelfahrt.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/christihimmelfahrt.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/christkind-weihnachtsmann-und-sankt-nikolaus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/christkind-weihnachtsmann-und-sankt-nikolaus.html" />
+    <loc>https://www.katholisch.app/de/christkind-weihnachtsmann-und-sankt-nikolaus.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/christkind-weihnachtsmann-und-sankt-nikolaus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/christkind-weihnachtsmann-und-sankt-nikolaus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/christliche-liebe.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/christliche-liebe.html" />
+    <loc>https://www.katholisch.app/de/christliche-liebe.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/christliche-liebe.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/christliche-liebe.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/das-fegefeuer.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/das-fegefeuer.html" />
+    <loc>https://www.katholisch.app/de/das-fegefeuer.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/das-fegefeuer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/das-fegefeuer.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/das-lehramt.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/das-lehramt.html" />
+    <loc>https://www.katholisch.app/de/das-lehramt.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/das-lehramt.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/das-lehramt.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/das-sieben-schloss-gebet.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/das-sieben-schloss-gebet.html" />
+    <loc>https://www.katholisch.app/de/das-sieben-schloss-gebet.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/das-sieben-schloss-gebet.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/das-sieben-schloss-gebet.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/den-richtigen-ehepartner-finden.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/den-richtigen-ehepartner-finden.html" />
+    <loc>https://www.katholisch.app/de/den-richtigen-ehepartner-finden.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/den-richtigen-ehepartner-finden.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/den-richtigen-ehepartner-finden.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/denk-du-in-mir-o-jesus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/denk-du-in-mir-o-jesus.html" />
+    <loc>https://www.katholisch.app/de/denk-du-in-mir-o-jesus.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/denk-du-in-mir-o-jesus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/denk-du-in-mir-o-jesus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/der-feigenbaum.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/der-feigenbaum.html" />
+    <loc>https://www.katholisch.app/de/der-feigenbaum.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/der-feigenbaum.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/der-feigenbaum.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/der-heiligste-name-jesus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/der-heiligste-name-jesus.html" />
+    <loc>https://www.katholisch.app/de/der-heiligste-name-jesus.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/der-heiligste-name-jesus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/der-heiligste-name-jesus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/der-weihnachtsbaum.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/der-weihnachtsbaum.html" />
+    <loc>https://www.katholisch.app/de/der-weihnachtsbaum.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/der-weihnachtsbaum.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/der-weihnachtsbaum.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/dezember-unbefleckte-empfangnis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/dezember-unbefleckte-empfangnis.html" />
+    <loc>https://www.katholisch.app/de/dezember-unbefleckte-empfaengnis.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/dezember-unbefleckte-empfaengnis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/dezember-unbefleckte-empfaengnis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-38-doktoren-der-kirche.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-38-doktoren-der-kirche.html" />
+    <loc>https://www.katholisch.app/de/die-38-doktoren-der-kirche.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-38-doktoren-der-kirche.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-38-doktoren-der-kirche.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-armen-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-armen-seelen.html" />
+    <loc>https://www.katholisch.app/de/die-armen-seelen.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-armen-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-armen-seelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-drei-weisen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-drei-weisen.html" />
+    <loc>https://www.katholisch.app/de/die-drei-weisen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-drei-weisen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-drei-weisen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-eine-heilige-katholische-und-apostolische.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-eine-heilige-katholische-und-apostolische.html" />
+    <loc>https://www.katholisch.app/de/die-eine-heilige-katholische-und-apostolische.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-eine-heilige-katholische-und-apostolische.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-eine-heilige-katholische-und-apostolische.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-funfzehn-vaterunser-der-hl-birgitta-1-jahr.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-funfzehn-vaterunser-der-hl-birgitta-1-jahr.html" />
+    <loc>https://www.katholisch.app/de/die-fuenfzehn-vaterunser-der-hl-birgitta-1-jahr.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-fuenfzehn-vaterunser-der-hl-birgitta-1-jahr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-fuenfzehn-vaterunser-der-hl-birgitta-1-jahr.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-heilige-messe-aufbau.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-heilige-messe-aufbau.html" />
+    <loc>https://www.katholisch.app/de/die-heilige-messe-aufbau.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-heilige-messe-aufbau.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-heilige-messe-aufbau.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-kirche-das-neue-israel.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-kirche-das-neue-israel.html" />
+    <loc>https://www.katholisch.app/de/die-kirche-das-neue-israel.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-kirche-das-neue-israel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-kirche-das-neue-israel.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-kirche-der-zukunft.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-kirche-der-zukunft.html" />
+    <loc>https://www.katholisch.app/de/die-kirche-der-zukunft.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-kirche-der-zukunft.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-kirche-der-zukunft.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-kreuzzuge.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-kreuzzuge.html" />
+    <loc>https://www.katholisch.app/de/die-kreuzzuege.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-kreuzzuege.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-kreuzzuege.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-namen-der-144000.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-namen-der-144000.html" />
+    <loc>https://www.katholisch.app/de/die-namen-der-144000.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-namen-der-144000.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-namen-der-144000.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-sieben-jahresfeste-im-at.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-sieben-jahresfeste-im-at.html" />
+    <loc>https://www.katholisch.app/de/die-sieben-jahresfeste-im-at.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-sieben-jahresfeste-im-at.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-sieben-jahresfeste-im-at.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-sieben-sakramente.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-sieben-sakramente.html" />
+    <loc>https://www.katholisch.app/de/die-sieben-sakramente.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-sieben-sakramente.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-sieben-sakramente.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-sieben-vaterunser-der-hl-birgitta-12-jahre.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-sieben-vaterunser-der-hl-birgitta-12-jahre.html" />
+    <loc>https://www.katholisch.app/de/die-sieben-vaterunser-der-hl-birgitta-12-jahre.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-sieben-vaterunser-der-hl-birgitta-12-jahre.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-sieben-vaterunser-der-hl-birgitta-12-jahre.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/die-zeichen-der-heiligen-messe.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/die-zeichen-der-heiligen-messe.html" />
+    <loc>https://www.katholisch.app/de/die-zeichen-der-heiligen-messe.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/die-zeichen-der-heiligen-messe.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/die-zeichen-der-heiligen-messe.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/dies-domini.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/dies-domini.html" />
+    <loc>https://www.katholisch.app/de/dies-domini.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/dies-domini.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/dies-domini.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/dogmen-der-katholischen-kirche.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/dogmen-der-katholischen-kirche.html" />
+    <loc>https://www.katholisch.app/de/dogmen-der-katholischen-kirche.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/dogmen-der-katholischen-kirche.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/dogmen-der-katholischen-kirche.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/dominikanischer-rosenkranz.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/dominikanischer-rosenkranz.html" />
+    <loc>https://www.katholisch.app/de/dominikanischer-rosenkranz.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/dominikanischer-rosenkranz.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/dominikanischer-rosenkranz.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ehelosigkeit-der-priester.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ehelosigkeit-der-priester.html" />
+    <loc>https://www.katholisch.app/de/ehelosigkeit-der-priester.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ehelosigkeit-der-priester.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ehelosigkeit-der-priester.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/eifersucht.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/eifersucht.html" />
+    <loc>https://www.katholisch.app/de/eifersucht.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/eifersucht.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/eifersucht.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/eine-theologie-des-leibes.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/eine-theologie-des-leibes.html" />
+    <loc>https://www.katholisch.app/de/eine-theologie-des-leibes.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/eine-theologie-des-leibes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/eine-theologie-des-leibes.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/epiphanie.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/epiphanie.html" />
+    <loc>https://www.katholisch.app/de/epiphanie.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/epiphanie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/epiphanie.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/erstkommunion.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/erstkommunion.html" />
+    <loc>https://www.katholisch.app/de/erstkommunion.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/erstkommunion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/erstkommunion.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/fastenzeit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/fastenzeit.html" />
+    <loc>https://www.katholisch.app/de/fastenzeit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fastenzeit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fastenzeit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/fatima-gebete.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/fatima-gebete.html" />
+    <loc>https://www.katholisch.app/de/fatima-gebete.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fatima-gebete.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fatima-gebete.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/februar-heilige-familie.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/februar-heilige-familie.html" />
+    <loc>https://www.katholisch.app/de/februar-heilige-familie.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/februar-heilige-familie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/februar-heilige-familie.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/feiertage.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/feiertage.html" />
+    <loc>https://www.katholisch.app/de/feiertage.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/feiertage.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/feiertage.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/fragen-fur-bibel-christen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/fragen-fur-bibel-christen.html" />
+    <loc>https://www.katholisch.app/de/fragen-fuer-bibel-christen.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fragen-fuer-bibel-christen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fragen-fuer-bibel-christen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/fronleichnam.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/fronleichnam.html" />
+    <loc>https://www.katholisch.app/de/fronleichnam.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fronleichnam.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fronleichnam.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/fruhkirchliche-zeugnisse.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/fruhkirchliche-zeugnisse.html" />
+    <loc>https://www.katholisch.app/de/fruehkirchliche-zeugnisse.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fruehkirchliche-zeugnisse.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fruehkirchliche-zeugnisse.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/funf-missinterpretierte-bibelstellen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/funf-missinterpretierte-bibelstellen.html" />
+    <loc>https://www.katholisch.app/de/fuenf-missinterpretierte-bibelstellen.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fuenf-missinterpretierte-bibelstellen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fuenf-missinterpretierte-bibelstellen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/furbitte.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/furbitte.html" />
+    <loc>https://www.katholisch.app/de/fuerbitte.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fuerbitte.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fuerbitte.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/furbitte-des-heiligen-thomas-von-aquin.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/furbitte-des-heiligen-thomas-von-aquin.html" />
+    <loc>https://www.katholisch.app/de/fuerbitte-des-heiligen-thomas-von-aquin.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/fuerbitte-des-heiligen-thomas-von-aquin.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/fuerbitte-des-heiligen-thomas-von-aquin.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/furcht-gottes.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/furcht-gottes.html" />
+    <loc>https://www.katholisch.app/de/furcht-gottes.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/furcht-gottes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/furcht-gottes.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-autoritat-jesu.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-autoritat-jesu.html" />
+    <loc>https://www.katholisch.app/de/gebet-autoritaet-jesu.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-autoritaet-jesu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-autoritaet-jesu.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-des-hl-franz-xaver.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-des-hl-franz-xaver.html" />
+    <loc>https://www.katholisch.app/de/gebet-des-hl-franz-xaver.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-des-hl-franz-xaver.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-des-hl-franz-xaver.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-eines-christlichen-vaters-fuer-seine-frau.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-eines-christlichen-vaters-fuer-seine-frau.html" />
+    <loc>https://www.katholisch.app/de/gebet-eines-christlichen-vaters-fuer-seine-frau.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-eines-christlichen-vaters-fuer-seine-frau.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-eines-christlichen-vaters-fuer-seine-frau.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-fur-den-papst.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-fur-den-papst.html" />
+    <loc>https://www.katholisch.app/de/gebet-fuer-den-papst.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-fuer-den-papst.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-fuer-den-papst.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-fur-die-familie.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-fur-die-familie.html" />
+    <loc>https://www.katholisch.app/de/gebet-fuer-die-familie.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-fuer-die-familie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-fuer-die-familie.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-fur-eheleute.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-fur-eheleute.html" />
+    <loc>https://www.katholisch.app/de/gebet-fuer-eheleute.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-fuer-eheleute.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-fuer-eheleute.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-fur-vater-und-ehemanner.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-fur-vater-und-ehemanner.html" />
+    <loc>https://www.katholisch.app/de/gebet-fuer-vaeter-und-ehemaenner.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-fuer-vaeter-und-ehemaenner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-fuer-vaeter-und-ehemaenner.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-gegen-damonische-einflusse.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-gegen-damonische-einflusse.html" />
+    <loc>https://www.katholisch.app/de/gebet-gegen-daemonische-einfluesse.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-gegen-daemonische-einfluesse.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-gegen-daemonische-einfluesse.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-gegen-die-ungeordnete-liebe-zur-welt.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-gegen-die-ungeordnete-liebe-zur-welt.html" />
+    <loc>https://www.katholisch.app/de/gebet-gegen-die-ungeordnete-liebe-zur-welt.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-gegen-die-ungeordnete-liebe-zur-welt.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-gegen-die-ungeordnete-liebe-zur-welt.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-um-den-zukunftigen-ehepartner.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-um-den-zukunftigen-ehepartner.html" />
+    <loc>https://www.katholisch.app/de/gebet-um-den-zukuenftigen-ehepartner.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-um-den-zukuenftigen-ehepartner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-um-den-zukuenftigen-ehepartner.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-um-sanftmut.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-um-sanftmut.html" />
+    <loc>https://www.katholisch.app/de/gebet-um-sanftmut.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-um-sanftmut.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-um-sanftmut.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-von-der-unbekannten-schulterwunde-des-herrn.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-von-der-unbekannten-schulterwunde-des-herrn.html" />
+    <loc>https://www.katholisch.app/de/gebet-von-der-unbekannten-schulterwunde-des-herrn.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-von-der-unbekannten-schulterwunde-des-herrn.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-von-der-unbekannten-schulterwunde-des-herrn.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-zu-jesus-christus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-zu-jesus-christus.html" />
+    <loc>https://www.katholisch.app/de/gebet-zu-jesus-christus.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-zu-jesus-christus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-zu-jesus-christus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-zur-hl-johanna-von-orleans.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-zur-hl-johanna-von-orleans.html" />
+    <loc>https://www.katholisch.app/de/gebet-zur-hl-johanna-von-orleans.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-zur-hl-johanna-von-orleans.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-zur-hl-johanna-von-orleans.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebet-zur-ubernahme-der-autoritat.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebet-zur-ubernahme-der-autoritat.html" />
+    <loc>https://www.katholisch.app/de/gebet-zur-uebernahme-der-autoritaet.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebet-zur-uebernahme-der-autoritaet.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebet-zur-uebernahme-der-autoritaet.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gebete-fuer-die-armen-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gebete-fuer-die-armen-seelen.html" />
+    <loc>https://www.katholisch.app/de/gebete-fuer-die-armen-seelen.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gebete-fuer-die-armen-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gebete-fuer-die-armen-seelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gehorsam.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gehorsam.html" />
+    <loc>https://www.katholisch.app/de/gehorsam.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gehorsam.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gehorsam.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/geistliche-kommunion.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/geistliche-kommunion.html" />
+    <loc>https://www.katholisch.app/de/geistliche-kommunion.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/geistliche-kommunion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/geistliche-kommunion.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/genesis-psychologisch-lesen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/genesis-psychologisch-lesen.html" />
+    <loc>https://www.katholisch.app/de/genesis-psychologisch-lesen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/genesis-psychologisch-lesen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/genesis-psychologisch-lesen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/geschichte-der-religiosen-ideen-von-mircea-eliade.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/geschichte-der-religiosen-ideen-von-mircea-eliade.html" />
+    <loc>https://www.katholisch.app/de/geschichte-der-religioesen-ideen-von-mircea-eliade.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/geschichte-der-religioesen-ideen-von-mircea-eliade.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/geschichte-der-religioesen-ideen-von-mircea-eliade.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/glaube-wissen-und-tun.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/glaube-wissen-und-tun.html" />
+    <loc>https://www.katholisch.app/de/glaube-wissen-und-tun.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/glaube-wissen-und-tun.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/glaube-wissen-und-tun.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/glaubensbekenntnisse-in-der-bibel.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/glaubensbekenntnisse-in-der-bibel.html" />
+    <loc>https://www.katholisch.app/de/glaubensbekenntnisse-in-der-bibel.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/glaubensbekenntnisse-in-der-bibel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/glaubensbekenntnisse-in-der-bibel.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/gott-vater-gebet.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/gott-vater-gebet.html" />
+    <loc>https://www.katholisch.app/de/gott-vater-gebet.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gott-vater-gebet.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gott-vater-gebet.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/grundonnerstag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/grundonnerstag.html" />
+    <loc>https://www.katholisch.app/de/gruendonnerstag.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/gruendonnerstag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/gruendonnerstag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/hand-der-mutter.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/hand-der-mutter.html" />
+    <loc>https://www.katholisch.app/de/hand-der-mutter.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/hand-der-mutter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/hand-der-mutter.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/hasatan.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/hasatan.html" />
+    <loc>https://www.katholisch.app/de/hasatan.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/hasatan.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/hasatan.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/hehre-konigin.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/hehre-konigin.html" />
+    <loc>https://www.katholisch.app/de/hehre-koenigin.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/hehre-koenigin.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/hehre-koenigin.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/heilige-eucharistie.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/heilige-eucharistie.html" />
+    <loc>https://www.katholisch.app/de/heilige-eucharistie.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/heilige-eucharistie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/heilige-eucharistie.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/heilungs-und-schutzgebet.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/heilungs-und-schutzgebet.html" />
+    <loc>https://www.katholisch.app/de/heilungs-und-schutzgebet.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/heilungs-und-schutzgebet.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/heilungs-und-schutzgebet.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/heilungs-und-schutzgebet-nach-pfr-klaus-mueller.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/heilungs-und-schutzgebet-nach-pfr-klaus-mueller.html" />
+    <loc>https://www.katholisch.app/de/heilungs-und-schutzgebet-nach-pfr-klaus-mueller.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/heilungs-und-schutzgebet-nach-pfr-klaus-mueller.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/heilungs-und-schutzgebet-nach-pfr-klaus-mueller.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/heilungsgebet-durch-tauferneuerung.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/heilungsgebet-durch-tauferneuerung.html" />
+    <loc>https://www.katholisch.app/de/heilungsgebet-durch-tauferneuerung.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/heilungsgebet-durch-tauferneuerung.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/heilungsgebet-durch-tauferneuerung.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/heiraten-nach-einem-jahr.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/heiraten-nach-einem-jahr.html" />
+    <loc>https://www.katholisch.app/de/heiraten-nach-einem-jahr.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/heiraten-nach-einem-jahr.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/heiraten-nach-einem-jahr.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/humanae-vitae.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/humanae-vitae.html" />
+    <loc>https://www.katholisch.app/de/humanae-vitae.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/humanae-vitae.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/humanae-vitae.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ikonen-heiligenbilder-und-statuen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ikonen-heiligenbilder-und-statuen.html" />
+    <loc>https://www.katholisch.app/de/ikonen-heiligenbilder-und-statuen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ikonen-heiligenbilder-und-statuen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ikonen-heiligenbilder-und-statuen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/islam-und-christentum.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/islam-und-christentum.html" />
+    <loc>https://www.katholisch.app/de/islam-und-christentum.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/islam-und-christentum.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/islam-und-christentum.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/islamisches-dilemma.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/islamisches-dilemma.html" />
+    <loc>https://www.katholisch.app/de/islamisches-dilemma.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/islamisches-dilemma.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/islamisches-dilemma.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ist-ostern-heidnisch.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ist-ostern-heidnisch.html" />
+    <loc>https://www.katholisch.app/de/ist-ostern-heidnisch.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ist-ostern-heidnisch.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ist-ostern-heidnisch.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ivf-als-prufstein-fur-das-lehramt.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ivf-als-prufstein-fur-das-lehramt.html" />
+    <loc>https://www.katholisch.app/de/ivf-als-pruefstein-fuer-das-lehramt.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ivf-als-pruefstein-fuer-das-lehramt.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ivf-als-pruefstein-fuer-das-lehramt.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/januar-allerheiligster-name-jesu.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/januar-allerheiligster-name-jesu.html" />
+    <loc>https://www.katholisch.app/de/januar-allerheiligster-name-jesu.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/januar-allerheiligster-name-jesu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/januar-allerheiligster-name-jesu.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/jesus-die-wahrheit.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/jesus-die-wahrheit.html" />
+    <loc>https://www.katholisch.app/de/jesus-die-wahrheit.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/jesus-die-wahrheit.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/jesus-die-wahrheit.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/jesus-du-quelle-aller-gute.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/jesus-du-quelle-aller-gute.html" />
+    <loc>https://www.katholisch.app/de/jesus-du-quelle-aller-guete.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/jesus-du-quelle-aller-guete.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/jesus-du-quelle-aller-guete.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/jesus-in-jedem-buch-der-bibel.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/jesus-in-jedem-buch-der-bibel.html" />
+    <loc>https://www.katholisch.app/de/jesus-in-jedem-buch-der-bibel.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/jesus-in-jedem-buch-der-bibel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/jesus-in-jedem-buch-der-bibel.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/john-henry-newman-18011890.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/john-henry-newman-18011890.html" />
+    <loc>https://www.katholisch.app/de/john-henry-newman-18011890.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/john-henry-newman-18011890.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/john-henry-newman-18011890.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/juli-kostbares-blut-jesu.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/juli-kostbares-blut-jesu.html" />
+    <loc>https://www.katholisch.app/de/juli-kostbares-blut-jesu.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/juli-kostbares-blut-jesu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/juli-kostbares-blut-jesu.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/jungfrau-mit-der-sternenkrone.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/jungfrau-mit-der-sternenkrone.html" />
+    <loc>https://www.katholisch.app/de/jungfrau-mit-der-sternenkrone.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/jungfrau-mit-der-sternenkrone.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/jungfrau-mit-der-sternenkrone.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/juni-allerheiligstes-herz-jesu.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/juni-allerheiligstes-herz-jesu.html" />
+    <loc>https://www.katholisch.app/de/juni-allerheiligstes-herz-jesu.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/juni-allerheiligstes-herz-jesu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/juni-allerheiligstes-herz-jesu.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/karfreitag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/karfreitag.html" />
+    <loc>https://www.katholisch.app/de/karfreitag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/karfreitag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/karfreitag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/karsamstag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/karsamstag.html" />
+    <loc>https://www.katholisch.app/de/karsamstag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/karsamstag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/karsamstag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/katechismus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/katechismus.html" />
+    <loc>https://www.katholisch.app/de/katechismus.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/katechismus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/katechismus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/katholisch-beziehung-fuhren.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/katholisch-beziehung-fuhren.html" />
+    <loc>https://www.katholisch.app/de/katholisch-beziehung-fuehren.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/katholisch-beziehung-fuehren.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/katholisch-beziehung-fuehren.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/katholische-kirche-in-der-bibel.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/katholische-kirche-in-der-bibel.html" />
+    <loc>https://www.katholisch.app/de/katholische-kirche-in-der-bibel.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/katholische-kirche-in-der-bibel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/katholische-kirche-in-der-bibel.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/katholisches-dating.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/katholisches-dating.html" />
+    <loc>https://www.katholisch.app/de/katholisches-dating.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/katholisches-dating.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/katholisches-dating.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/kindertaufe.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/kindertaufe.html" />
+    <loc>https://www.katholisch.app/de/kindertaufe.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/kindertaufe.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/kindertaufe.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/klassische-gebete-fuer-die-armen-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/klassische-gebete-fuer-die-armen-seelen.html" />
+    <loc>https://www.katholisch.app/de/klassische-gebete-fuer-die-armen-seelen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/klassische-gebete-fuer-die-armen-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/klassische-gebete-fuer-die-armen-seelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/laurentius-von-brindisi-15591619.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/laurentius-von-brindisi-15591619.html" />
+    <loc>https://www.katholisch.app/de/laurentius-von-brindisi-15591619.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/laurentius-von-brindisi-15591619.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/laurentius-von-brindisi-15591619.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/lauretanische-litanei.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/lauretanische-litanei.html" />
+    <loc>https://www.katholisch.app/de/lauretanische-litanei.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/lauretanische-litanei.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/lauretanische-litanei.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/litanei-der-demut.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/litanei-der-demut.html" />
+    <loc>https://www.katholisch.app/de/litanei-der-demut.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/litanei-der-demut.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/litanei-der-demut.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/litanei-vom-kostbaren-blut.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/litanei-vom-kostbaren-blut.html" />
+    <loc>https://www.katholisch.app/de/litanei-vom-kostbaren-blut.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/litanei-vom-kostbaren-blut.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/litanei-vom-kostbaren-blut.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/magnifica-humanitas.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/magnifica-humanitas.html" />
+    <loc>https://www.katholisch.app/de/maerz-heiliger-josef.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/maerz-heiliger-josef.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/maerz-heiliger-josef.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/mai-maria-mutter-gottes.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/mai-maria-mutter-gottes.html" />
+    <loc>https://www.katholisch.app/de/magnifica-humanitas.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/magnifica-humanitas.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/magnifica-humanitas.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/mammon-ehe-und-gottvertrauen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/mammon-ehe-und-gottvertrauen.html" />
+    <loc>https://www.katholisch.app/de/mai-maria-mutter-gottes.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/mai-maria-mutter-gottes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/mai-maria-mutter-gottes.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/maria-unbefleckte-empfngnis.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/maria-unbefleckte-empfngnis.html" />
+    <loc>https://www.katholisch.app/de/mammon-ehe-und-gottvertrauen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/mammon-ehe-und-gottvertrauen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/mammon-ehe-und-gottvertrauen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/marias-mutterschoss.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/marias-mutterschoss.html" />
+    <loc>https://www.katholisch.app/de/maria-unbefleckte-empfaengnis.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/maria-unbefleckte-empfaengnis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/maria-unbefleckte-empfaengnis.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/marz-heiliger-josef.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/marz-heiliger-josef.html" />
+    <loc>https://www.katholisch.app/de/marias-mutterschoss.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/marias-mutterschoss.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/marias-mutterschoss.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/matthaus-und-deuteronomium.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/matthaus-und-deuteronomium.html" />
+    <loc>https://www.katholisch.app/de/matthaeus-und-deuteronomium.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/matthaeus-und-deuteronomium.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/matthaeus-und-deuteronomium.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/melchisedek-bis-jesus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/melchisedek-bis-jesus.html" />
+    <loc>https://www.katholisch.app/de/melchisedek-bis-jesus.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/melchisedek-bis-jesus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/melchisedek-bis-jesus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ministrieren-in-der-heiligen-messe.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ministrieren-in-der-heiligen-messe.html" />
+    <loc>https://www.katholisch.app/de/ministrieren-in-der-heiligen-messe.html</loc>
+    <lastmod>2026-09-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ministrieren-in-der-heiligen-messe.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ministrieren-in-der-heiligen-messe.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/monatsandachten.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/monatsandachten.html" />
+    <loc>https://www.katholisch.app/de/monatsandachten.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/monatsandachten.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/monatsandachten.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/november-arme-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/november-arme-seelen.html" />
+    <loc>https://www.katholisch.app/de/november-arme-seelen.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/november-arme-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/november-arme-seelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/novene-zum-heiligen-geist.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/novene-zum-heiligen-geist.html" />
+    <loc>https://www.katholisch.app/de/novene-zum-heiligen-geist.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/novene-zum-heiligen-geist.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/novene-zum-heiligen-geist.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/novene-zum-heiligsten-herzen-jesu.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/novene-zum-heiligsten-herzen-jesu.html" />
+    <loc>https://www.katholisch.app/de/novene-zum-heiligsten-herzen-jesu.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/novene-zum-heiligsten-herzen-jesu.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/novene-zum-heiligsten-herzen-jesu.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/novenen-und-langere-gebete-fuer-die-armen-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/novenen-und-langere-gebete-fuer-die-armen-seelen.html" />
+    <loc>https://www.katholisch.app/de/novenen-und-laengere-gebete-fuer-die-armen-seelen.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/novenen-und-laengere-gebete-fuer-die-armen-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/novenen-und-laengere-gebete-fuer-die-armen-seelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/o-gesegneter-heiliger-josef.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/o-gesegneter-heiliger-josef.html" />
+    <loc>https://www.katholisch.app/de/o-gesegneter-heiliger-josef.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/o-gesegneter-heiliger-josef.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/o-gesegneter-heiliger-josef.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/obhut-des-heiligen-joseph.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/obhut-des-heiligen-joseph.html" />
+    <loc>https://www.katholisch.app/de/obhut-des-heiligen-joseph.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/obhut-des-heiligen-joseph.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/obhut-des-heiligen-joseph.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/oktober-rosenkranz.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/oktober-rosenkranz.html" />
+    <loc>https://www.katholisch.app/de/oktober-rosenkranz.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/oktober-rosenkranz.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/oktober-rosenkranz.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/ostern.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/ostern.html" />
+    <loc>https://www.katholisch.app/de/ostern.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/ostern.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/ostern.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/palmsonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/palmsonntag.html" />
+    <loc>https://www.katholisch.app/de/palmsonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/palmsonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/palmsonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/patriarch-isaak-der-stille-trager-der-verheissung.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/patriarch-isaak-der-stille-trager-der-verheissung.html" />
+    <loc>https://www.katholisch.app/de/patriarch-isaak-der-stille-traeger-der-verheissung.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/patriarch-isaak-der-stille-traeger-der-verheissung.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/patriarch-isaak-der-stille-traeger-der-verheissung.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/patriarch-jakob-der-gottesstreiter.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/patriarch-jakob-der-gottesstreiter.html" />
+    <loc>https://www.katholisch.app/de/patriarch-jakob-der-gottesstreiter.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/patriarch-jakob-der-gottesstreiter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/patriarch-jakob-der-gottesstreiter.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/patriarch-josef-ein-stilles-reden-gottes.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/patriarch-josef-ein-stilles-reden-gottes.html" />
+    <loc>https://www.katholisch.app/de/patriarch-josef-ein-stilles-reden-gottes.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/patriarch-josef-ein-stilles-reden-gottes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/patriarch-josef-ein-stilles-reden-gottes.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/pfingsten.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/pfingsten.html" />
+    <loc>https://www.katholisch.app/de/pfingsten.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/pfingsten.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/pfingsten.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/populare-falschbehauptungen-uber-den-katholizismus.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/populare-falschbehauptungen-uber-den-katholizismus.html" />
+    <loc>https://www.katholisch.app/de/populaere-falschbehauptungen-ueber-den-katholizismus.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/populaere-falschbehauptungen-ueber-den-katholizismus.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/populaere-falschbehauptungen-ueber-den-katholizismus.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/preisgebet-der-heiligen-engel-zur-heiligsten.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/preisgebet-der-heiligen-engel-zur-heiligsten.html" />
+    <loc>https://www.katholisch.app/de/preisgebet-der-heiligen-engel-zur-heiligsten.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/preisgebet-der-heiligen-engel-zur-heiligsten.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/preisgebet-der-heiligen-engel-zur-heiligsten.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/primatsstellung-petri-und-der-rmischen-kirche.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/primatsstellung-petri-und-der-rmischen-kirche.html" />
+    <loc>https://www.katholisch.app/de/primatsstellung-petri-und-der-roemischen-kirche.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/primatsstellung-petri-und-der-roemischen-kirche.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/primatsstellung-petri-und-der-roemischen-kirche.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/prophezeiungen-uber-jesus-im-at.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/prophezeiungen-uber-jesus-im-at.html" />
+    <loc>https://www.katholisch.app/de/prophezeiungen-ueber-jesus-im-at.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/prophezeiungen-ueber-jesus-im-at.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/prophezeiungen-ueber-jesus-im-at.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/reconquista.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/reconquista.html" />
+    <loc>https://www.katholisch.app/de/reconquista.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/reconquista.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/reconquista.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/rosenkranze-fuer-die-armen-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/rosenkranze-fuer-die-armen-seelen.html" />
+    <loc>https://www.katholisch.app/de/rosenkraenze-fuer-die-armen-seelen.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/rosenkraenze-fuer-die-armen-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/rosenkraenze-fuer-die-armen-seelen.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/salve-regina.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/salve-regina.html" />
+    <loc>https://www.katholisch.app/de/salve-regina.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/salve-regina.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/salve-regina.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/schutzengelweihe.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/schutzengelweihe.html" />
+    <loc>https://www.katholisch.app/de/schutzengelweihe.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/schutzengelweihe.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/schutzengelweihe.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/sein-name-ist-auf-ihre-stirn-geschrieben.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/sein-name-ist-auf-ihre-stirn-geschrieben.html" />
+    <loc>https://www.katholisch.app/de/sein-name-ist-auf-ihre-stirn-geschrieben.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/sein-name-ist-auf-ihre-stirn-geschrieben.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/sein-name-ist-auf-ihre-stirn-geschrieben.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/september-schutzengel.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/september-schutzengel.html" />
+    <loc>https://www.katholisch.app/de/september-schutzengel.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/september-schutzengel.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/september-schutzengel.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/sitemap.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/sitemap.html" />
+    <loc>https://www.katholisch.app/de/sitemap.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/sitemap.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/sitemap.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/sola-scriptura.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/sola-scriptura.html" />
+    <loc>https://www.katholisch.app/de/sola-scriptura.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/sola-scriptura.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/sola-scriptura.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/sola-scriptura-und-das-at.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/sola-scriptura-und-das-at.html" />
+    <loc>https://www.katholisch.app/de/sola-scriptura-und-das-at.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/sola-scriptura-und-das-at.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/sola-scriptura-und-das-at.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/sozialstaat-und-nachstenliebe.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/sozialstaat-und-nachstenliebe.html" />
+    <loc>https://www.katholisch.app/de/sozialstaat-und-naechstenliebe.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/sozialstaat-und-naechstenliebe.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/sozialstaat-und-naechstenliebe.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-birgitta-23-07.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-birgitta-23-07.html" />
+    <loc>https://www.katholisch.app/de/st-birgitta-23-07.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-birgitta-23-07.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-birgitta-23-07.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-carlo-acutis-12-10.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-carlo-acutis-12-10.html" />
+    <loc>https://www.katholisch.app/de/st-carlo-acutis-12-10.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-carlo-acutis-12-10.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-carlo-acutis-12-10.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-jeanne-darc-30-05.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-jeanne-darc-30-05.html" />
+    <loc>https://www.katholisch.app/de/st-jeanne-darc-30-05.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-jeanne-darc-30-05.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-jeanne-darc-30-05.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-josef-19-03.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-josef-19-03.html" />
+    <loc>https://www.katholisch.app/de/st-josef-19-03.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-josef-19-03.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-josef-19-03.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-kateri-tekakwitha-17-04.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-kateri-tekakwitha-17-04.html" />
+    <loc>https://www.katholisch.app/de/st-kateri-tekakwitha-17-04.html</loc>
+    <lastmod>2026-10-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-kateri-tekakwitha-17-04.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-kateri-tekakwitha-17-04.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-longinus-16-10.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-longinus-16-10.html" />
+    <loc>https://www.katholisch.app/de/st-longinus-16-10.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-longinus-16-10.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-longinus-16-10.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-nikolaus-06-12.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-nikolaus-06-12.html" />
+    <loc>https://www.katholisch.app/de/st-nikolaus-06-12.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-nikolaus-06-12.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-nikolaus-06-12.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-pier-giorgio-frassati-04-07.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-pier-giorgio-frassati-04-07.html" />
+    <loc>https://www.katholisch.app/de/st-pier-giorgio-frassati-04-07.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-pier-giorgio-frassati-04-07.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-pier-giorgio-frassati-04-07.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/st-thomas-apostel-03-07.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/st-thomas-apostel-03-07.html" />
+    <loc>https://www.katholisch.app/de/st-thomas-apostel-03-07.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/st-thomas-apostel-03-07.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/st-thomas-apostel-03-07.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/stabat-mater.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/stabat-mater.html" />
+    <loc>https://www.katholisch.app/de/stabat-mater.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/stabat-mater.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/stabat-mater.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/stefanitag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/stefanitag.html" />
+    <loc>https://www.katholisch.app/de/stefanitag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/stefanitag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/stefanitag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/stundengebet.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/stundengebet.html" />
+    <loc>https://www.katholisch.app/de/stundengebet.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/stundengebet.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/stundengebet.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/suhnung-fur-andere.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/suhnung-fur-andere.html" />
+    <loc>https://www.katholisch.app/de/suehnung-fuer-andere.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/suehnung-fuer-andere.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/suehnung-fuer-andere.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/tagliches-gebet-fur-verfolgte-katholiken-und.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/tagliches-gebet-fur-verfolgte-katholiken-und.html" />
+    <loc>https://www.katholisch.app/de/taegliches-gebet-fuer-verfolgte-katholiken-und.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/taegliches-gebet-fuer-verfolgte-katholiken-und.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/taegliches-gebet-fuer-verfolgte-katholiken-und.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/trinitat.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/trinitat.html" />
+    <loc>https://www.katholisch.app/de/trinitaet.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/trinitaet.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/trinitaet.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/tugenden-und-todsunden.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/tugenden-und-todsunden.html" />
+    <loc>https://www.katholisch.app/de/tugenden-und-todsuenden.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/tugenden-und-todsuenden.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/tugenden-und-todsuenden.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/una-caro.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/una-caro.html" />
+    <loc>https://www.katholisch.app/de/una-caro.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/una-caro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/una-caro.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/vater-unser-meditation.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/vater-unser-meditation.html" />
+    <loc>https://www.katholisch.app/de/vater-unser-meditation.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/vater-unser-meditation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/vater-unser-meditation.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/vergebung.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/vergebung.html" />
+    <loc>https://www.katholisch.app/de/vergebung.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/vergebung.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/vergebung.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/verse-und-bilder.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/verse-und-bilder.html" />
+    <loc>https://www.katholisch.app/de/verse-und-bilder.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/verse-und-bilder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/verse-und-bilder.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/vom-alten-gesetz-zum-neuen-bund.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/vom-alten-gesetz-zum-neuen-bund.html" />
+    <loc>https://www.katholisch.app/de/vom-alten-gesetz-zum-neuen-bund.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/vom-alten-gesetz-zum-neuen-bund.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/vom-alten-gesetz-zum-neuen-bund.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/wann-wird-eine-suende-zur-todsuende.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/wann-wird-eine-suende-zur-todsuende.html" />
+    <loc>https://www.katholisch.app/de/wann-wird-eine-suende-zur-todsuende.html</loc>
+    <lastmod>2026-09-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/wann-wird-eine-suende-zur-todsuende.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/wann-wird-eine-suende-zur-todsuende.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/was-macht-jesus-heute.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/was-macht-jesus-heute.html" />
+    <loc>https://www.katholisch.app/de/was-macht-jesus-heute.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/was-macht-jesus-heute.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/was-macht-jesus-heute.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/weihnachten.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/weihnachten.html" />
+    <loc>https://www.katholisch.app/de/weihnachten.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/weihnachten.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/weihnachten.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/weissersonntag-barmherzigkeitssonntag.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/weissersonntag-barmherzigkeitssonntag.html" />
+    <loc>https://www.katholisch.app/de/weissersonntag-barmherzigkeitssonntag.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/weissersonntag-barmherzigkeitssonntag.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/weissersonntag-barmherzigkeitssonntag.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/wie-war-jesus-ein-opfer.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/wie-war-jesus-ein-opfer.html" />
+    <loc>https://www.katholisch.app/de/wie-war-jesus-ein-opfer.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/wie-war-jesus-ein-opfer.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/wie-war-jesus-ein-opfer.html" />
   </url>
   <url>
-    <loc>https://katholisch.app/de/zeugnisse-von-erhorten-gebeten-an-die-armen-seelen.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://katholisch.app/de/zeugnisse-von-erhorten-gebeten-an-die-armen-seelen.html" />
+    <loc>https://www.katholisch.app/de/zeugnisse-von-erhoerten-gebeten-an-die-armen-seelen.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.katholisch.app/de/zeugnisse-von-erhoerten-gebeten-an-die-armen-seelen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.katholisch.app/de/zeugnisse-von-erhoerten-gebeten-an-die-armen-seelen.html" />
   </url>
 </urlset>
