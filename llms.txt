@@ -12,6 +12,7 @@ Die Inhalte sind nicht offiziell von der katholischen Kirche anerkannt. Sie sind
 - [Grundlagen](https://www.katholisch.app/de/beichte-spickzettel.html): Praktische Einfuehrungen zu Beichte, Bibel, Katechismus, Dogmen und Sakramenten.
 - [Bibel verstehen](https://www.katholisch.app/de/bibelauslegung-methoden.html): Auslegungen und thematische Bibelhilfen aus katholischer Perspektive.
 - [Lesungen](https://www.katholisch.app/de/2026-07-05-vierzehnter-sonntag-im-jahreskreis.html): Sonntagslesungen mit kurzer katholischer Deutung.
+- [Bibelstellen-Register](https://www.katholisch.app/de/bibelstellen-register.html): Alle ausgelegten Bibelstellen nach Buechern geordnet, mit Link zum Lesungsartikel.
 - [Feiertage](https://www.katholisch.app/de/feiertage.html): Katholische Feiertage, Kirchenjahr und Monatsandachten.
 
 ## Hinweise
