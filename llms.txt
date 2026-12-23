@@ -18,4 +18,5 @@ Die Inhalte sind nicht offiziell von der katholischen Kirche anerkannt. Sie sind
 ## Hinweise
 
 - [Disclaimer](https://www.katholisch.app/de/): Der Website-Footer erklaert Charakter und Grenzen des Projekts.
+- [English pages](https://www.katholisch.app/en/): Eine Auswahl ist ins Englische uebersetzt (Grundlagen, einzelne Themen und Gebete); vollstaendig ist nur die deutsche Fassung. Der englische Katechismus ist der amtliche Text von vatican.va.
 - [XML-Sitemap](https://www.katholisch.app/sitemap.xml): Maschinenlesbare Liste aller gebauten Seiten.

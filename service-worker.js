@@ -1,4 +1,4 @@
-const CACHE_NAME = "katholisch-app-pwa-b1d33319af3f";
+const CACHE_NAME = "katholisch-app-pwa-e662fabb589b";
 const PRECACHE_URLS = [
   "./",
   "de/",
@@ -256,16 +256,41 @@ const PRECACHE_URLS = [
   "de/weissersonntag-barmherzigkeitssonntag.html",
   "de/wie-war-jesus-ein-opfer.html",
   "de/zeugnisse-von-erhoerten-gebeten-an-die-armen-seelen.html",
+  "en/",
+  "en/2026-11-15-dreiunddreissigster-sonntag-im-jahreskreis.html",
+  "en/anima-christi.html",
+  "en/baseler-katechismus.html",
+  "en/beichte-spickzettel.html",
+  "en/bibel-spickzettel.html",
+  "en/das-fegefeuer.html",
+  "en/der-weihnachtsbaum.html",
+  "en/die-fuenfzehn-vaterunser-der-hl-birgitta-1-jahr.html",
+  "en/die-sieben-sakramente.html",
+  "en/die-sieben-vaterunser-der-hl-birgitta-12-jahre.html",
+  "en/dogmen-der-katholischen-kirche.html",
+  "en/fragen-fuer-bibel-christen.html",
+  "en/glaubensbekenntnisse-in-der-bibel.html",
+  "en/humanae-vitae.html",
+  "en/ikonen-heiligenbilder-und-statuen.html",
+  "en/katechismus.html",
+  "en/katholisches-dating.html",
+  "en/kindertaufe.html",
+  "en/populaere-falschbehauptungen-ueber-den-katholizismus.html",
+  "en/sitemap.html",
+  "en/st-carlo-acutis-12-10.html",
+  "en/verse-und-bilder.html",
+  "en/vom-alten-gesetz-zum-neuen-bund.html",
+  "en/weihnachten.html",
   "index.html",
   "llms.txt",
   "manifest.webmanifest",
   "robots.txt",
   "sitemap.xml",
-  "static/css/katholisch-app.css?v=09aaed87a48d",
-  "static/css/main.css?v=09aaed87a48d",
-  "static/css/motion.css?v=09aaed87a48d",
+  "static/css/katholisch-app.css?v=615e0c4ad270",
+  "static/css/main.css?v=615e0c4ad270",
+  "static/css/motion.css?v=615e0c4ad270",
   "static/img/logo.png",
-  "static/js/motion.js?v=09aaed87a48d"
+  "static/js/motion.js?v=615e0c4ad270"
 ];
 const OFFLINE_HTML = "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>katholisch leben</title><style>body{font-family:system-ui,sans-serif;background:#f7f3ee;color:#2a1a14;margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}.card{max-width:38rem;background:#fff;border-radius:20px;padding:24px;box-shadow:0 18px 50px rgba(42,26,20,.12)}h1{margin-top:0}p{line-height:1.6}</style></head><body><div class=\"card\"><h1>Offline</h1><p>This page is not available offline yet. Reconnect and open it once to store it for later.</p></div></body></html>";
 
